@@ -1,0 +1,7 @@
+Groups (prompt × condition, excluding C0-alias): 440  (expected 440)
+  Progress: 20/440  Progress: 40/440  Progress: 60/440  Progress: 80/440  Progress: 100/440  Progress: 120/440  Progress: 140/440  Progress: 160/440  Progress: 180/440  Progress: 200/440  Progress: 220/440  Progress: 240/440  Progress: 260/440  Progress: 280/440  Progress: 300/440  Progress: 320/440  Progress: 340/440  Progress: 360/440  Progress: 380/440  Progress: 400/440  Progress: 420/440  Progress: 440/440
+Computed metrics for 440 groups.
+Wrote data/metrics_long.csv  (440 rows)
+Wrote data/metrics_summary.csv  (11 rows)
+
+  PASS: row count checks green.

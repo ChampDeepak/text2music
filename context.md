@@ -19,7 +19,7 @@
 
 ## 2. The Problem (one paragraph)
 
-Open text-to-music models (MusicGen, Stable Audio Open) produce audibly similar outputs when sampled multiple times from the same prompt. There is no published Pareto characterization of the diversity–quality trade-off in music generation, and practitioners tune sampling knobs (temperature, classifier-free guidance, top-k) blindly. We (a) measure where MusicGen sits on this Pareto frontier and (b) test whether a simple training-free intervention — using an LLM to expand one prompt into N stylistically-divergent sub-prompts — pushes the frontier outward.
+Open text-to-music models (HeartMuLa) produce audibly similar outputs when sampled multiple times from the same prompt. There is no published Pareto characterization of the diversity–quality trade-off in music generation, and practitioners tune sampling knobs (temperature, classifier-free guidance, top-k) blindly. We (a) measure where HeartMuLa sits on this Pareto frontier and (b) test whether a simple training-free intervention — using an LLM to expand one prompt into N stylistically-divergent sub-prompts — pushes the frontier outward.
 
 ---
 
@@ -27,7 +27,7 @@ Open text-to-music models (MusicGen, Stable Audio Open) produce audibly similar 
 
 ### H1 — Characterization
 
-Under default settings, MusicGen's inter-sample CLAP-embedding cosine similarity for fixed prompts is **high (≥ 0.85)**, and reducing classifier-free-guidance (CFG) and increasing sampling temperature **monotonically reduces** this similarity at a measurable cost to text-audio CLAP alignment ("quality").
+Under default settings, HeartMuLa's inter-sample CLAP-embedding cosine similarity for fixed prompts is **high (≥ 0.85)**, and reducing classifier-free-guidance (CFG) and increasing sampling temperature **monotonically reduces** this similarity at a measurable cost to text-audio CLAP alignment ("quality").
 
 **H1 is confirmed iff all four hold:**
 1. C0 mean D_CLAP has a 95% bootstrap CI whose lower bound ≥ 0.85.
@@ -51,22 +51,22 @@ LLM-mediated prompt expansion (C2) **strictly dominates** decoding-parameter tun
 | H2 confirmed | Lead with it in the abstract. |
 | C2 matches C1 (no dominance) | "Two roads to the same frontier; prompt expansion is preferable for interpretability and composability." |
 | C2 worse than C1 | Negative result: "prompt expansion underperforms decoding tuning — cautionary finding for LLM-orchestration trend." |
-| All conditions look similar | Measurement paper: "CLAP-based diversity metrics are insensitive to MusicGen perturbations within explored range." |
+| All conditions look similar | Measurement paper: "CLAP-based diversity metrics are insensitive to HeartMuLa perturbations within explored range." |
 
 ---
 
 ## 4. Method At-a-Glance
 
-- **Model:** MusicGen-medium (1.5B params) via `audiocraft` on Colab T4. ~10s clips.
+- **Model:** HeartMuLa-oss-3B (3B params) via `heartlib` on Colab T4. ~10s clips.
 - **Prompts:** 40 prompts spanning 4 axes (10 each): genre-only, genre+mood, genre+instrumentation, free-form descriptive.
 - **Samples per (prompt, condition):** N = 4.
 - **Conditions:**
-  - **C0** — defaults (temp=1.0, top_k=250, cfg=3.0). 40 prompts × 4 = 160 clips.
-  - **C1** — decoding sweep over (temp ∈ {1.0, 1.2, 1.5}) × (cfg ∈ {3.0, 2.0, 1.0}). 9 cells. 40 × 9 × 4 = 1,440 clips.
+  - **C0** — HeartMuLa paper defaults (temp=1.0, top_k=50, cfg=1.5). 40 prompts × 4 = 160 clips.
+  - **C1** — decoding sweep over (temp ∈ {1.0, 1.2, 1.5}) × (cfg ∈ {1.5, 1.0, 0.5}). 9 cells. 40 × 9 × 4 = 1,440 clips.
   - **C2** — LLM prompt expansion. Each prompt → 4 stylistically-divergent rewrites (one Claude API call per prompt). Each rewrite generates one sample using C0 decoding params. 40 × 4 = 160 clips.
   - **C3 (stretch)** — C2 expansion + best (temp, cfg) cell from C1. 40 × 4 = 160 clips.
 - **Total audio:** ~1,760 clips (or 1,920 with C3). ~4 hrs GPU time.
-- **Note on C0/C1 overlap:** the (temp=1.0, cfg=3.0) cell of C1 has the same parameters as C0. Decision: keep them as separate condition labels in the data but reuse the audio (record the same audio paths under both `condition=C0` and `condition=C1_t1.0_c3.0`). Save the 160 clips once. Document this in the manifest.
+- **Note on C0/C1 overlap:** the (temp=1.0, cfg=1.5) cell of C1 has the same parameters as C0. Decision: keep them as separate condition labels in the data but reuse the audio (record the same audio paths under both `condition=C0` and `condition=C1_t1.0_c1.5`). Save the 160 clips once. Document this in the manifest.
 
 ### Metrics (recap)
 
@@ -90,10 +90,10 @@ The pipeline produces three layered artifacts. Each task either consumes or prod
 |---|---|---|
 | `prompt_id` | str | `p07` |
 | `prompt_text` | str | `"melancholic synthwave"` |
-| `condition` | str | `C0`, `C1_t1.2_c2.0`, `C2`, `C3` |
+| `condition` | str | `C0`, `C1_t1.2_c1.0`, `C2`, `C3` |
 | `temp` | float | `1.0` |
-| `cfg` | float | `3.0` |
-| `top_k` | int | `250` |
+| `cfg` | float | `1.5` |
+| `top_k` | int | `50` |
 | `top_p` | float (nullable) | `null` |
 | `expanded_prompt_text` | str (nullable) | the C2 rewrite, else null |
 | `sample_id` | int | `0`, `1`, `2`, `3` |
@@ -101,7 +101,7 @@ The pipeline produces three layered artifacts. Each task either consumes or prod
 | `audio_path` | str | `audio/C0/p07/0.wav` |
 | `embedding_path` | str | `embeddings/C0/p07/0.npz` |
 | `duration_s` | float | `10.0` |
-| `model_version` | str | `facebook/musicgen-medium@<commit>` |
+| `model_version` | str | `benjiaiplayground/HeartMuLa-oss-3B-bf16@<commit>` |
 | `clap_version` | str | `laion/clap-htsat-unfused@<commit>` |
 
 This is the source of truth. Every clip lives here. **Never delete a row; mark `failed=True` if a clip is bad.**
@@ -113,9 +113,9 @@ For C0+C1+C2(+C3), exactly:
 | column | example |
 |---|---|
 | `prompt_id` | `p07` |
-| `condition` | `C1_t1.2_c2.0` |
+| `condition` | `C1_t1.2_c1.0` |
 | `temp` | `1.2` |
-| `cfg` | `2.0` |
+| `cfg` | `1.0` |
 | `D_CLAP` | `0.842` |
 | `D_chroma` | `0.71` |
 | `D_tempo` | `4.3` |

@@ -1,0 +1,27 @@
+{
+  "H2.L1": {
+    "c2_D_CLAP": 0.4763,
+    "c2_Q_CLAP": 0.1343,
+    "n_frontier_pts": 2,
+    "passed": true,
+    "criterion": "C2 not dominated by any C0+C1 point in (D_CLAP, Q_CLAP) space"
+  },
+  "H2.L2": {
+    "best_c1_condition": "C1_t1.5_c1.5",
+    "n_pairs": 40,
+    "c2_mean_D_CLAP": 0.4763,
+    "c1_mean_D_CLAP": 0.4797,
+    "wilcoxon_stat": 413.0,
+    "p_value": 0.5185519402375576,
+    "passed": false,
+    "criterion": "Wilcoxon p < 0.05 with C2 < C1 alternative"
+  },
+  "H2.L3": {
+    "n_bootstrap": 10000,
+    "n_prompts": 40,
+    "fraction_dominating": 0.9038,
+    "passed": false,
+    "criterion": "fraction >= 0.95"
+  },
+  "H2_confirmed": false
+}

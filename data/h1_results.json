@@ -1,0 +1,33 @@
+{
+  "H1.C0": {
+    "n": 40,
+    "D_CLAP_mean": 0.4849,
+    "CI_95_low": 0.4621,
+    "CI_95_high": 0.5075,
+    "threshold": 0.85,
+    "passed": false,
+    "criterion": "CI lower bound >= 0.85"
+  },
+  "H1.C1a": {
+    "n": 360,
+    "rho": -0.0071,
+    "p_value": 0.8936400641968546,
+    "passed": false,
+    "criterion": "rho < 0 and p < 0.05"
+  },
+  "H1.C1b": {
+    "n": 360,
+    "rho": -0.1623,
+    "p_value": 0.0020100548360240445,
+    "passed": false,
+    "criterion": "rho > 0 and p < 0.05"
+  },
+  "H1.C1c": {
+    "n": 360,
+    "rho": 0.0968,
+    "p_value": 0.06665205800405033,
+    "passed": false,
+    "criterion": "rho > 0 and p < 0.05"
+  },
+  "H1_confirmed": false
+}

@@ -1,0 +1,442 @@
+[
+  {
+    "prompt_id": "p01",
+    "axis": "genre",
+    "text": "lo-fi hip hop beat",
+    "c2_expansions": [
+      "vintage lo-fi hip hop with dusty vinyl crackle and mellow jazz piano",
+      "lo-fi hip hop beat with warm tape hiss and slow boom-bap drums at seventy beats per minute",
+      "chill lo-fi hip hop with ambient rain textures and detuned electric piano",
+      "lo-fi hip hop groove with chopped soul vocal samples and heavy sidechain compression"
+    ]
+  },
+  {
+    "prompt_id": "p02",
+    "axis": "genre",
+    "text": "progressive rock",
+    "c2_expansions": [
+      "epic progressive rock with soaring mellotron strings and complex time signature changes",
+      "seventies progressive rock with hammond organ and extended guitar solos",
+      "modern progressive rock with atmospheric synthesizers and driving double bass drums",
+      "mellow progressive rock with acoustic passages building to heavy distorted climaxes"
+    ]
+  },
+  {
+    "prompt_id": "p03",
+    "axis": "genre",
+    "text": "ambient electronic",
+    "c2_expansions": [
+      "shimmering ambient electronic with granular synthesis textures and evolving pad drones",
+      "dark ambient electronic with deep sub-bass pulses and distant metallic resonances",
+      "warm ambient electronic with analog tape loops and gentle modular synthesizer patches",
+      "spacious ambient electronic with reversed piano notes and slowly morphing filter sweeps"
+    ]
+  },
+  {
+    "prompt_id": "p04",
+    "axis": "genre",
+    "text": "jazz fusion",
+    "c2_expansions": [
+      "seventies jazz fusion with funky slap bass and wah-wah electric guitar",
+      "modern jazz fusion with complex polyrhythmic drums and fretless bass grooves",
+      "smooth jazz fusion with rhodes electric piano and muted trumpet melodies",
+      "energetic jazz fusion with fast bebop saxophone lines over driving rock drums"
+    ]
+  },
+  {
+    "prompt_id": "p05",
+    "axis": "genre",
+    "text": "synthwave",
+    "c2_expansions": [
+      "dark synthwave with pulsing analog bassline and ominous detuned lead synthesizer",
+      "bright synthwave with arpeggiated sequences and soaring pad melodies from the eighties",
+      "slow synthwave with lush reverb-drenched chords and dreamy vocoder textures",
+      "driving synthwave with fast gated drums and aggressive distorted synth leads"
+    ]
+  },
+  {
+    "prompt_id": "p06",
+    "axis": "genre",
+    "text": "bossa nova",
+    "c2_expansions": [
+      "classic bossa nova with gentle nylon guitar fingerpicking and soft brushed snare",
+      "modern bossa nova with electric piano chords and subtle electronic percussion",
+      "upbeat bossa nova with flute melody and lively shaker percussion at medium tempo",
+      "melancholic bossa nova with cello accompaniment and sparse piano voicings"
+    ]
+  },
+  {
+    "prompt_id": "p07",
+    "axis": "genre",
+    "text": "drum and bass",
+    "c2_expansions": [
+      "liquid drum and bass with smooth rolling breakbeats and warm deep bass",
+      "dark neurofunk drum and bass with aggressive distorted bass and mechanical rhythms",
+      "atmospheric drum and bass with ethereal vocal pads and minimal percussion",
+      "jungle-inspired drum and bass with chopped breakbeats and heavy sub-bass at high tempo"
+    ]
+  },
+  {
+    "prompt_id": "p08",
+    "axis": "genre",
+    "text": "classical piano sonata",
+    "c2_expansions": [
+      "romantic era piano sonata with dramatic dynamic contrasts and lyrical melodies",
+      "minimalist piano sonata with repeating arpeggiated patterns and subtle harmonic shifts",
+      "baroque-influenced piano sonata with ornamental trills and contrapuntal passages",
+      "modern piano sonata with dissonant clusters and percussive extended techniques"
+    ]
+  },
+  {
+    "prompt_id": "p09",
+    "axis": "genre",
+    "text": "reggae dub",
+    "c2_expansions": [
+      "deep reggae dub with heavy spring reverb on snare and echoing delay effects",
+      "roots reggae dub with melodica lead and one-drop drum pattern",
+      "digital reggae dub with electronic bass drops and wobble effects",
+      "mellow reggae dub with acoustic guitar skank and gentle horn section"
+    ]
+  },
+  {
+    "prompt_id": "p10",
+    "axis": "genre",
+    "text": "post-punk",
+    "c2_expansions": [
+      "angular post-punk with jagged guitar riffs and driving motorik drumbeat",
+      "dark post-punk with deep bass lines and cold reverb-soaked atmosphere",
+      "art-school post-punk with jangly twelve-string guitar and syncopated drums",
+      "noisy post-punk with feedback-laden guitar and urgent vocal energy"
+    ]
+  },
+  {
+    "prompt_id": "p11",
+    "axis": "genre_mood",
+    "text": "melancholic synthwave with a sense of longing",
+    "c2_expansions": [
+      "wistful synthwave with slow arpeggios and distant reverb-drenched pad chords evoking nostalgia",
+      "bittersweet synthwave with minor key melody on analog lead synth and gentle drum machine",
+      "lonely synthwave with sparse detuned chords and tape-degraded textures",
+      "mournful synthwave with slow string-like pads and deep pulsing bass at low tempo"
+    ]
+  },
+  {
+    "prompt_id": "p12",
+    "axis": "genre_mood",
+    "text": "uplifting trance with euphoric energy",
+    "c2_expansions": [
+      "euphoric trance with soaring supersaw lead and building snare roll crescendo",
+      "uplifting trance with bright pluck arpeggios and anthemic chord progression at high tempo",
+      "energetic trance with layered vocal chops and driving four-on-the-floor kick",
+      "triumphant trance with epic orchestral stabs and sweeping filter risers"
+    ]
+  },
+  {
+    "prompt_id": "p13",
+    "axis": "genre_mood",
+    "text": "dark ambient drone with an ominous atmosphere",
+    "c2_expansions": [
+      "sinister ambient drone with low rumbling bass and distant metallic scraping textures",
+      "foreboding ambient drone with reversed vocal whispers and slowly evolving dissonant harmonics",
+      "oppressive ambient drone with heavy distorted sub-frequencies and industrial machinery sounds",
+      "eerie ambient drone with detuned bell tones and cavernous reverb creating vast emptiness"
+    ]
+  },
+  {
+    "prompt_id": "p14",
+    "axis": "genre_mood",
+    "text": "cheerful acoustic folk with a carefree vibe",
+    "c2_expansions": [
+      "sunny acoustic folk with bright strummed guitar and whistled melody in a major key",
+      "playful acoustic folk with banjo picking and light tambourine at a bouncy tempo",
+      "warm acoustic folk with fingerpicked nylon guitar and gentle hand claps",
+      "breezy acoustic folk with mandolin and upright bass creating a rustic countryside feel"
+    ]
+  },
+  {
+    "prompt_id": "p15",
+    "axis": "genre_mood",
+    "text": "aggressive industrial metal with relentless intensity",
+    "c2_expansions": [
+      "crushing industrial metal with mechanical drum loops and down-tuned distorted guitar riffs",
+      "chaotic industrial metal with glitchy electronic noise bursts and pounding double kick drums",
+      "brutal industrial metal with sampled factory sounds and grinding low-end bass at fast tempo",
+      "menacing industrial metal with slow heavy stomp rhythm and distorted synth stabs"
+    ]
+  },
+  {
+    "prompt_id": "p16",
+    "axis": "genre_mood",
+    "text": "serene classical strings with peaceful calm",
+    "c2_expansions": [
+      "gentle classical strings with legato violin melody and soft sustained cello harmony",
+      "tranquil classical strings with slow tremolo violas and delicate pizzicato accents",
+      "ethereal classical strings with high harmonics and flowing arpeggiated harp accompaniment",
+      "pastoral classical strings with warm chamber ensemble and graceful waltz-like rhythm"
+    ]
+  },
+  {
+    "prompt_id": "p17",
+    "axis": "genre_mood",
+    "text": "nostalgic chiptune with playful warmth",
+    "c2_expansions": [
+      "retro chiptune with bouncy square wave melody and simple triangle wave bass",
+      "cheerful chiptune with fast arpeggiated leads and eight-bit drum patterns",
+      "cozy chiptune with gentle pulse wave chords and slow melodic phrases",
+      "adventurous chiptune with heroic fanfare melody and energetic noise channel percussion"
+    ]
+  },
+  {
+    "prompt_id": "p18",
+    "axis": "genre_mood",
+    "text": "anxious glitch hop with restless tension",
+    "c2_expansions": [
+      "jittery glitch hop with stuttering vocal cuts and erratic syncopated drum patterns",
+      "nervous glitch hop with rapid granular textures and unstable wobbling bass",
+      "paranoid glitch hop with distorted bit-crushed samples and unpredictable tempo shifts",
+      "frantic glitch hop with chaotic sliced breakbeats and sharp metallic stab accents"
+    ]
+  },
+  {
+    "prompt_id": "p19",
+    "axis": "genre_mood",
+    "text": "euphoric house music with joyful celebration",
+    "c2_expansions": [
+      "celebratory house with bright piano chords and uplifting gospel-inspired vocal harmonies",
+      "blissful deep house with warm analog pad layers and groovy shuffled hi-hats",
+      "ecstatic house music with soaring string stabs and driving beat at high energy",
+      "sunny house music with tropical marimba melody and bouncing disco-influenced bassline"
+    ]
+  },
+  {
+    "prompt_id": "p20",
+    "axis": "genre_mood",
+    "text": "somber blues with deep emotional weight",
+    "c2_expansions": [
+      "mournful delta blues with slide guitar and sparse stomping foot percussion",
+      "heavy blues with wailing harmonica and slow twelve-bar electric guitar",
+      "dark blues ballad with tremolo-soaked clean guitar and weeping string bends",
+      "raw acoustic blues with fingerpicked resonator guitar and low gravelly vocal hum"
+    ]
+  },
+  {
+    "prompt_id": "p21",
+    "axis": "genre_instrumentation",
+    "text": "jazz trio with upright bass, piano, and brushed drums",
+    "c2_expansions": [
+      "intimate jazz trio with walking bass lines and sparse piano comping over gentle brush patterns",
+      "lively bebop jazz trio with fast piano runs and driving upright bass pizzicato",
+      "cool jazz trio with understated piano chords and relaxed brushwork at slow tempo",
+      "modern jazz trio with angular piano voicings and polyrhythmic brush patterns"
+    ]
+  },
+  {
+    "prompt_id": "p22",
+    "axis": "genre_instrumentation",
+    "text": "electronic beat with analog synthesizer and drum machine",
+    "c2_expansions": [
+      "retro electronic beat with squelchy acid bassline and crisp drum machine hits",
+      "minimal electronic beat with evolving filter sweeps on warm analog pad and tight kick",
+      "dark electronic beat with gritty distorted synth lead and industrial drum patterns",
+      "funky electronic beat with bouncy analog bass sequence and shuffled hi-hat groove"
+    ]
+  },
+  {
+    "prompt_id": "p23",
+    "axis": "genre_instrumentation",
+    "text": "folk song with acoustic guitar and harmonica",
+    "c2_expansions": [
+      "dusty folk song with fingerpicked steel string guitar and wailing blues harmonica",
+      "upbeat folk song with rhythmic guitar strumming and bright harmonica melody in major key",
+      "sparse folk song with gentle nylon guitar arpeggios and soft harmonica drones",
+      "driving folk song with fast flatpicking guitar and energetic harmonica riffs"
+    ]
+  },
+  {
+    "prompt_id": "p24",
+    "axis": "genre_instrumentation",
+    "text": "orchestral piece with strings and french horn",
+    "c2_expansions": [
+      "majestic orchestral piece with soaring french horn melody and sweeping string crescendo",
+      "pastoral orchestral piece with gentle string tremolo and warm french horn call",
+      "dramatic orchestral piece with aggressive string staccato and bold french horn fanfare",
+      "mysterious orchestral piece with muted strings and distant french horn echoes in minor key"
+    ]
+  },
+  {
+    "prompt_id": "p25",
+    "axis": "genre_instrumentation",
+    "text": "hip hop beat with rhodes piano and vinyl scratches",
+    "c2_expansions": [
+      "boom-bap hip hop with dusty rhodes chords and rhythmic vinyl scratch patterns",
+      "smooth hip hop beat with jazzy rhodes improvisation and subtle turntable effects",
+      "hard-hitting hip hop with staccato rhodes stabs and aggressive vinyl scratch solos",
+      "laid-back hip hop with warm tremolo rhodes and slow tempo vinyl crackle textures"
+    ]
+  },
+  {
+    "prompt_id": "p26",
+    "axis": "genre_instrumentation",
+    "text": "ambient track with pad synthesizer and field recordings",
+    "c2_expansions": [
+      "nature-inspired ambient with lush evolving pad and birdsong field recordings",
+      "urban ambient track with dark droning pad and city traffic field recordings",
+      "oceanic ambient with shimmering granular pad and underwater field recordings",
+      "nocturnal ambient track with deep warm pad and cricket and wind field recordings"
+    ]
+  },
+  {
+    "prompt_id": "p27",
+    "axis": "genre_instrumentation",
+    "text": "rock song with distorted electric guitar and heavy drums",
+    "c2_expansions": [
+      "classic rock with overdriven crunch guitar riffs and powerful snare-driven groove",
+      "grunge rock with heavily distorted sludgy guitar and loose thundering drums",
+      "punk rock with fast power chord progressions and aggressive pounding drum beat",
+      "stoner rock with fuzzy down-tuned guitar riffs and slow heavy drum patterns"
+    ]
+  },
+  {
+    "prompt_id": "p28",
+    "axis": "genre_instrumentation",
+    "text": "latin percussion ensemble with congas and timbales",
+    "c2_expansions": [
+      "fiery salsa percussion with rapid conga tumbaos and sharp timbale cascara patterns",
+      "afro-cuban percussion ensemble with deep conga slaps and syncopated timbale bell accents",
+      "relaxed bossa percussion with soft conga brushing and gentle timbale rim clicks",
+      "carnival percussion with driving conga rhythms and explosive timbale rolls at fast tempo"
+    ]
+  },
+  {
+    "prompt_id": "p29",
+    "axis": "genre_instrumentation",
+    "text": "country ballad with steel guitar and fiddle",
+    "c2_expansions": [
+      "heartfelt country ballad with weeping pedal steel bends and gentle fiddle harmony",
+      "classic honky-tonk ballad with twangy steel guitar and lively fiddle fills",
+      "modern country ballad with atmospheric steel guitar swells and cinematic fiddle melody",
+      "bluegrass-tinged country ballad with dobro slides and fast fiddle breakdown"
+    ]
+  },
+  {
+    "prompt_id": "p30",
+    "axis": "genre_instrumentation",
+    "text": "minimal techno with kick drum and acid bassline",
+    "c2_expansions": [
+      "hypnotic minimal techno with deep throbbing kick and slowly evolving acid squelch",
+      "stripped-back minimal techno with tight punchy kick and dry staccato acid riff",
+      "spacious minimal techno with reverberant kick and filtered acid bassline at slow tempo",
+      "driving minimal techno with relentless kick pattern and aggressive resonant acid sequence"
+    ]
+  },
+  {
+    "prompt_id": "p31",
+    "axis": "free_form",
+    "text": "dreamy lo-fi track like watching rain fall on a quiet lazy afternoon",
+    "c2_expansions": [
+      "hazy lo-fi beat with warm vinyl static and soft piano chords drifting like afternoon clouds",
+      "sleepy lo-fi track with gentle guitar loop and muffled rain ambience at very slow tempo",
+      "nostalgic lo-fi piece with detuned cassette tape melody and distant thunder sounds",
+      "peaceful lo-fi track with soft rhodes chords and light brush percussion like gentle drizzle"
+    ]
+  },
+  {
+    "prompt_id": "p32",
+    "axis": "free_form",
+    "text": "energetic festival music with pounding bass and soaring synth melodies building to a drop",
+    "c2_expansions": [
+      "explosive festival anthem with massive supersaw lead building over pounding sub-bass kick",
+      "high-energy festival track with bright pluck melody and aggressive bass drop at peak tempo",
+      "euphoric festival music with layered vocal chops building tension before a massive impact",
+      "driving festival banger with distorted lead synth and relentless four-on-the-floor kick pattern"
+    ]
+  },
+  {
+    "prompt_id": "p33",
+    "axis": "free_form",
+    "text": "soft piano melody drifting over warm ambient pads like morning mist in a valley",
+    "c2_expansions": [
+      "delicate piano notes over slowly evolving string-like pads creating a gentle sunrise atmosphere",
+      "sparse piano melody with shimmering granular pad textures and soft reverb tail like fog",
+      "tender piano arpeggios floating above deep warm synthesizer drones at dawn",
+      "gentle piano chords with breathy pad whispers and distant birdsong creating pastoral calm"
+    ]
+  },
+  {
+    "prompt_id": "p34",
+    "axis": "free_form",
+    "text": "gritty urban beat with deep sub-bass and choppy vocal samples echoing through concrete tunnels",
+    "c2_expansions": [
+      "dark trap beat with heavy sub-bass and pitched-down vocal fragments in a hollow space",
+      "industrial urban beat with crunchy distorted bass and stuttering glitched vocal chops",
+      "raw grime beat with aggressive sub-bass wobble and rapid-fire chopped vocal stabs",
+      "murky urban beat with cavernous reverb on vocal samples and rumbling low-end pressure"
+    ]
+  },
+  {
+    "prompt_id": "p35",
+    "axis": "free_form",
+    "text": "ethereal choir voices layered over slow arpeggiated synthesizers creating a vast cosmic atmosphere",
+    "c2_expansions": [
+      "angelic choir harmonies floating above gentle analog arpeggios in an expansive space",
+      "ghostly processed vocal textures over crystalline digital arpeggios with deep cosmic reverb",
+      "warm layered voices drifting over slow modular synth sequences beneath starlit ambience",
+      "haunting solo voice echoing over dark minor-key arpeggios creating infinite depth"
+    ]
+  },
+  {
+    "prompt_id": "p36",
+    "axis": "free_form",
+    "text": "fast cinematic orchestral music with dramatic brass and thundering percussion for an action sequence",
+    "c2_expansions": [
+      "intense orchestral action score with aggressive french horn stabs and rapid timpani rolls",
+      "epic cinematic orchestral with massive trombone blasts and driving taiko drum patterns",
+      "urgent orchestral chase music with staccato string runs and explosive cymbal crashes",
+      "heroic orchestral fanfare with triumphant trumpet melody and powerful snare march rhythm"
+    ]
+  },
+  {
+    "prompt_id": "p37",
+    "axis": "free_form",
+    "text": "gentle acoustic fingerpicking with warm reverb and subtle strings evoking a quiet meadow",
+    "c2_expansions": [
+      "soft nylon guitar fingerpicking with lush cello accompaniment and morning dew atmosphere",
+      "delicate steel string fingerpicking with airy violin harmonics and gentle breeze ambience",
+      "warm classical guitar arpeggios with soft viola melody and pastoral countryside reverb",
+      "intimate fingerpicking patterns with distant string ensemble and quiet flowing stream ambience"
+    ]
+  },
+  {
+    "prompt_id": "p38",
+    "axis": "free_form",
+    "text": "glitchy experimental electronic music with stuttering rhythms and metallic textures shifting unpredictably",
+    "c2_expansions": [
+      "fragmented electronic collage with granular vocal processing and broken beat patterns",
+      "chaotic experimental beats with bit-crushed percussion and rapidly morphing digital noise",
+      "abstract electronic piece with micro-edited clicks and resonant metallic feedback loops",
+      "deconstructed electronic with time-stretched textures and irregular polymetric drum programming"
+    ]
+  },
+  {
+    "prompt_id": "p39",
+    "axis": "free_form",
+    "text": "smooth midnight jazz with muted trumpet floating over brushed drums and walking bass",
+    "c2_expansions": [
+      "late-night jazz with warm flugelhorn melody and gentle swing rhythm in a smoky atmosphere",
+      "cool midnight jazz with soft muted cornet and sparse brushwork at a relaxed tempo",
+      "intimate jazz ballad with breathy trumpet over slow walking bass and light cymbal touches",
+      "dusky jazz combo with mellow trumpet lines and deep round bass tones in a dim room"
+    ]
+  },
+  {
+    "prompt_id": "p40",
+    "axis": "free_form",
+    "text": "tribal percussion with deep didgeridoo drones and chanting creating a hypnotic ritual atmosphere",
+    "c2_expansions": [
+      "ceremonial tribal drums with pulsing didgeridoo overtones and rhythmic group chanting",
+      "meditative tribal rhythm with continuous circular breathing drone and soft hand drum patterns",
+      "intense tribal percussion with accelerating tempo and powerful didgeridoo beneath ecstatic chanting",
+      "ancient ritual soundscape with resonant didgeridoo vibrations and sparse percussive accents"
+    ]
+  }
+]
